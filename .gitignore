@@ -1,0 +1,28 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+backend/target/
+
+# Frontend dependencies and build
+frontend/node_modules/
+frontend/dist/
+
+# IDE files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# Test response files
+*-response.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

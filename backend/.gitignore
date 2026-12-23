@@ -1,0 +1,22 @@
+# Maven build output
+target/
+
+# IDE files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# Environment secrets
+.env
+
+# Test and API response artifacts
+*-response.json
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
